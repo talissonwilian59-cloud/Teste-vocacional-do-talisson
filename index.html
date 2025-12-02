@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teste Vocacional</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Teste Vocacional do Talisson</h1>
+    <p>Responda cada pergunta com a alternativa que mais combina com você.</p>
+  </header>
+
+  <main id="app">
+    <div id="question-card" class="card">
+      <div id="progress">0 / 0</div>
+      <h2 id="question-title"></h2>
+
+      <form id="answers-form"></form>
+
+      <div class="controls">
+        <button id="prev-btn" class="btn">Anterior</button>
+        <button id="next-btn" class="btn">Próxima</button>
+      </div>
+    </div>
+
+    <div id="result-card" class="card hidden">
+      <h2>Resultado</h2>
+      <p id="score-text"></p>
+      <div id="advice"></div>
+      <button id="restart-btn" class="btn">Refazer</button>
+    </div>
+  </main>
+
+  <footer>
+    <small>Feito para o repositório talissonwilian59-cloud/Teste-vocacional-do-talisson</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
