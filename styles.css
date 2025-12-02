@@ -1,0 +1,82 @@
+/* styles.css - estilo básico e responsivo para o teste vocacional */
+:root{
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --accent: #2b6cb0;
+  --muted: #6b7280;
+  --success:#2f855a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background:var(--bg);
+  color:#111827;
+  display:flex;
+  min-height:100vh;
+  flex-direction:column;
+  align-items:center;
+}
+header{
+  text-align:center;
+  padding:28px 16px 8px;
+}
+main#app{
+  width:100%;
+  max-width:760px;
+  padding:16px;
+  flex:1;
+}
+.card{
+  background:var(--card);
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.08);
+  padding:20px;
+  margin-bottom:16px;
+}
+#progress{
+  font-size:0.95rem;
+  color:var(--muted);
+  margin-bottom:8px;
+}
+#question-title{
+  margin:8px 0 18px;
+  font-size:1.2rem;
+}
+.answers-list{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  margin-bottom:16px;
+}
+.answer-option{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+  border:1px solid rgba(15,23,42,0.04);
+}
+.answer-option input{transform:scale(1.1)}
+.controls{
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+}
+.btn{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn[disabled]{opacity:0.5;cursor:not-allowed}
+.hidden{display:none}
+footer{padding:12px;text-align:center;color:var(--muted);font-size:0.9rem}
+@media (max-width:520px){
+  .card{padding:14px}
+  #question-title{font-size:1rem}
+}

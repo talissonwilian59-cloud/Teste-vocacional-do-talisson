@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "text": "O que você mais gosta de fazer no seu tempo livre?",
+    "weights": { "arte": 1, "aventura": 1, "tech": 1, "social": 0.2 }
+  },
+  {
+    "id": 2,
+    "text": "Você prefere trabalhar sozinho ou em equipe?",
+    "weights": { "tech": 0.6, "engenh": 0.6, "social": 0.2 }
+  },
+  {
+    "id": 3,
+    "text": "Prefere atividades práticas ou intelectuais?",
+    "weights": { "engenh": 1, "tech": 0.8, "arte": 0.4 }
+  },
+  {
+    "id": 4,
+    "text": "Em quais matérias da escola você se destaca?",
+    "weights": { "tech": 1, "engenh": 1, "arte": 0.5, "negocio": 0.6 }
+  },
+  {
+    "id": 5,
+    "text": "Você gosta de resolver problemas lógicos ou criativos?",
+    "weights": { "tech": 1, "arte": 1 }
+  },
+  {
+    "id": 6,
+    "text": "Você se imagina trabalhando em ambientes abertos ou fechados?",
+    "weights": { "aventura": 1, "engenh": 0.4, "social": 0.3 }
+  },
+  {
+    "id": 7,
+    "text": "Você gosta de ajudar pessoas diretamente?",
+    "weights": { "social": 1, "negocio": 0.2 }
+  },
+  {
+    "id": 8,
+    "text": "Você lida bem com pressão e prazos?",
+    "weights": { "negocio": 1, "tech": 0.6, "engenh": 0.6 }
+  },
+  {
+    "id": 9,
+    "text": "Você prefere trabalhos com rotina ou com variedade diária?",
+    "weights": { "aventura": 1, "arte": 0.8, "tech": 0.3 }
+  },
+  {
+    "id": 10,
+    "text": "Você se considera uma pessoa comunicativa?",
+    "weights": { "social": 1, "negocio": 0.6 }
+  },
+  {
+    "id": 11,
+    "text": "Você gosta de tecnologia e inovação?",
+    "weights": { "tech": 1 }
+  },
+  {
+    "id": 12,
+    "text": "Você gostaria de trabalhar viajando?",
+    "weights": { "aventura": 1, "social": 0.4 }
+  },
+  {
+    "id": 13,
+    "text": "Você prefere atividades que envolvam cálculos, escrita ou arte?",
+    "weights": { "negocio": 0.8, "tech": 0.8, "arte": 0.9 }
+  },
+  {
+    "id": 14,
+    "text": "Você se sente mais motivado por estabilidade ou novos desafios?",
+    "weights": { "negocio": 0.6, "aventura": 1, "tech": 0.6 }
+  },
+  {
+    "id": 15,
+    "text": "Qual seria o trabalho dos seus sonhos, mesmo que pareça distante?",
+    "weights": { "arte": 0.8, "aventura": 0.9, "tech": 0.6, "social": 0.6 }
+  }
+]
